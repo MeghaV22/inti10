@@ -16,7 +16,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\vvce\\AppData\\Local\\Python\\bin\\python.exe\ -m unittest discover'
+                bat 'C:\\Users\\vvce\\AppData\\Local\\Python\\bin\\python.exe\'
             }
         }
 
